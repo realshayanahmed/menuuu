@@ -1,0 +1,9 @@
+{
+  "name": "Pan-Seared Barramundi Fish",
+  "description": "Fresh ocean Barramundi fillet pan-seared to golden perfection with crisp skin and microgreens.",
+  "price": "490",
+  "glbPath": "/models/BarramundiFish.glb",
+  "usdzPath": "/models/Avocado.usdz",
+  "isCustom": false,
+  "scale": "1.0"
+}
